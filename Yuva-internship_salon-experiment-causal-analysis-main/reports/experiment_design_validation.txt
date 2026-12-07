@@ -1,0 +1,29 @@
+EXPERIMENT DESIGN VALIDATION
+All inspected data is synthetic/simulated.
+
+Result: PASS
+Design document exists: True
+Appointment records inspected: 300,000
+Outlets included: 22 (expected 22)
+Control outlets: 11
+Treatment outlets: 11
+Inconsistent outlet assignment labels: 0
+Inconsistent treatment_applied flags: 0
+Invalid or out-of-period dates: 0
+Invalid discount assignment rows: 0
+
+PERIODS
+- Pre-experiment: 2025-01-01 to 2025-06-30 (181 days; 150,000 records)
+- Experiment: 2025-07-01 to 2025-12-31 (184 days; 150,000 records)
+
+PRE-PERIOD SAMPLE-SIZE INPUTS (DESCRIPTIVE / PLANNING ONLY)
+- Baseline mean revenue per appointment: INR 2,678.94
+- Appointment-level sample standard deviation: INR 3,588.64
+- Alpha: 0.05 (two-sided); desired power: 80%
+- Illustrative 5% MDE: INR 133.95; naive independent observations per arm: 11,268
+- Illustrative 10% MDE: INR 267.89; naive independent observations per arm: 2,817
+- Illustrative 15% MDE: INR 401.84; naive independent observations per arm: 1,252
+- These are appointment-level normal-approximation planning figures, not cluster-adjusted sample-size estimates or hypothesis-test results.
+
+Required metric fields available: True
+Raw and cleaned source SHA-256 snapshots unchanged during validation: True

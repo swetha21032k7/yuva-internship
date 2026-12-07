@@ -1,0 +1,5 @@
+experiment_group,period,appointment_count,mean_discount_percentage,minimum_discount_percentage,maximum_discount_percentage,distinct_discount_values
+control,post,73886,0.0,0.0,0.0,1
+control,pre,73789,0.0,0.0,0.0,1
+treatment,post,76114,8.51485929001235,5.0,15.0,3
+treatment,pre,76211,0.0,0.0,0.0,1

@@ -1,0 +1,3 @@
+analysis_level,eligible_units,theta,original_outcome_variance,adjusted_outcome_variance,absolute_variance_reduction,variance_reduction_percent,formula_max_abs_error,pre_post_correlation
+Customer-level baseline cohort (descriptive),1837,0.004662672476754098,34837113.32295674,34836280.30050968,833.0224470645189,0.002391192517422444,0.0,0.0048899821240876344
+Outlet-level revenue per appointment (cluster-aware sensitivity),22,-0.5625420942353208,10810.104319049206,10450.995725189761,359.1085938594442,3.3219715856639334,0.0,-0.18226276596342714

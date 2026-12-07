@@ -1,0 +1,22 @@
+CUPED VALIDATION: PASS
+All data and findings are synthetic/simulated.
+Appointments inspected: 300,000
+Outlets included: 22 (11 treatment / 11 control)
+Unique identified customers: 39,979
+Eligible consistent baseline customers: 1,837
+Customers flagged for mixed assignment: 37,832
+Appointments without customer IDs: 11,697
+Charts present: 6/6
+Tables present: 10/10
+Notebook code cells executed: 6/6
+Customer-level treatment inference: Not reported (descriptive only)
+Raw and cleaned CSVs unchanged: True
+
+CHECKS
+- PASS: Dates, fixed 11/11 outlet assignments, and denominator fields verified.
+- PASS: Customer records reconcile: 39,979 unique known IDs; 1,837 eligible baseline IDs.
+- PASS: Appointments without customer IDs are counted and excluded only from customer-level calculations.
+- PASS: Customer theta, CUPED formula, baseline summary, and variance reduction independently verified.
+- PASS: Outlet-level p-values, intervals, and 22-unit inference checks are valid; customer-level effects remain descriptive.
+- PASS: Notebook executed without errors: 6 code cells.
+- PASS: Raw and cleaned CSV hashes are unchanged during validation.

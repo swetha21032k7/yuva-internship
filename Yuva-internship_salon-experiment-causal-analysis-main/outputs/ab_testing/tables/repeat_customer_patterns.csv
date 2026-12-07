@@ -1,0 +1,3 @@
+experiment_group,identified_customers,customers_with_2plus_completed_appointments,completed_appointments_for_identified_customers,note
+control,31305,18066,60958,"Missing customer IDs are excluded, not treated as identities."
+treatment,31785,18656,62987,"Missing customer IDs are excluded, not treated as identities."

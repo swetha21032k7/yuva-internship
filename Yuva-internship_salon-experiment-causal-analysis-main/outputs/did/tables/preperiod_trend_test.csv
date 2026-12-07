@@ -1,0 +1,2 @@
+outcome,preperiod_start,preperiod_end,treatment_minus_control_slope_per_month,standard_error,ci_lower_95,ci_upper_95,p_value,inference_df,outlet_month_observations,outlets,method,interpretation_note
+Monthly outlet mean revenue per appointment,2025-01-01,2025-06-30,24.083936063567858,9.475100985583452,4.37938487375563,43.78848725338008,0.018978504350717837,21.0,132,22,Outlet fixed effects and linear month trend; outlet-clustered CRV1 SE with finite-sample correction,A non-significant test cannot establish parallel trends.

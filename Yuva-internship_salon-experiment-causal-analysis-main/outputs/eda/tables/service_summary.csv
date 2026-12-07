@@ -1,0 +1,19 @@
+service_id,service_name,service_category,appointment_count,completed_appointments,average_service_price,average_duration_minutes,service_revenue,total_revenue
+SVC012,Bridal - Package,Bridal,16891,14564,15000.0,240.0,213711750.0,215731350.0
+SVC006,Hair Spa - Scalp Therapy,Hair Spa,16746,14472,1500.0,60.0,21220650.0,23160150.0
+SVC002,Haircut - Styling,Haircut,16831,14465,650.0,45.0,9199417.5,11212167.5
+SVC004,Hair Spa - Express,Hair Spa,16800,14464,900.0,45.0,12734415.0,14720715.0
+SVC001,Haircut - Classic,Haircut,16824,14445,350.0,30.0,4947932.5,6934632.5
+SVC009,Facial - Premium,Facial,16737,14425,3200.0,90.0,45164000.0,47204600.0
+SVC010,Bridal - Consultation,Bridal,16699,14360,1200.0,45.0,16869720.0,18807420.0
+SVC011,Bridal - Makeup,Bridal,16662,14347,8500.0,150.0,119240125.0,121202475.0
+SVC015,Hair Coloring - Highlights,Hair Coloring,16653,14338,6800.0,180.0,95375780.0,97325880.0
+SVC017,Skin Care - Detan,Skin Care,16673,14316,1300.0,60.0,18200260.0,20137860.0
+SVC018,Skin Care - Consultation,Skin Care,16596,14300,500.0,30.0,6994600.0,8948750.0
+SVC014,Hair Coloring - Global,Hair Coloring,16566,14277,4800.0,150.0,67062480.0,69005030.0
+SVC005,Hair Spa - Deep Conditioning,Hair Spa,16628,14276,1800.0,75.0,25155000.0,27071850.0
+SVC007,Facial - Classic,Facial,16658,14276,1400.0,60.0,19547220.0,21485220.0
+SVC003,Haircut - Kids,Haircut,16593,14260,300.0,25.0,4187190.0,6118090.0
+SVC013,Hair Coloring - Root Touch-up,Hair Coloring,16490,14162,2200.0,90.0,30478360.0,32384960.0
+SVC008,Facial - Hydrating,Facial,16522,14161,2200.0,75.0,30486940.0,32369390.0
+SVC016,Skin Care - Cleanup,Skin Care,16431,14120,800.0,45.0,11055440.0,13053590.0

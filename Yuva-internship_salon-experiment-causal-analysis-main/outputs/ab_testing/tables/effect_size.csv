@@ -1,0 +1,2 @@
+effect_size,value,cohens_d_before_correction,pooled_outlet_sd,degrees_of_freedom,note
+Hedges' g (outlet mean revenue per appointment),-4.902191276711808,-5.095698827108327,37.34040083221788,20,Standardized descriptive outlet-level difference; not a causal effect.

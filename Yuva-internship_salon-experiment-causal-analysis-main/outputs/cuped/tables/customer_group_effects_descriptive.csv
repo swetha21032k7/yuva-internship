@@ -1,0 +1,2 @@
+outcome,treatment_eligible_customers,control_eligible_customers,treatment_unadjusted_mean,control_unadjusted_mean,treatment_adjusted_mean,control_adjusted_mean,unadjusted_treatment_minus_control,cuped_adjusted_treatment_minus_control,inference
+Experiment-period revenue per eligible baseline customer,969,868,4311.3519091847265,5099.769585253456,4310.663992159783,5100.537547923006,-788.4176760687296,-789.8735557632226,Descriptive only; customers are not independent randomized units.

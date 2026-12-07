@@ -1,0 +1,6 @@
+dataset,rows,columns,missing_cells,date_min,date_max
+salon_appointments_cleaned.csv,300000,42,688643,2025-01-01,2025-12-31
+salon_customers_cleaned.csv,40000,6,3026,,
+salon_outlets_cleaned.csv,22,4,0,,
+salon_stylists_cleaned.csv,176,3,0,,
+salon_services_cleaned.csv,18,5,0,,

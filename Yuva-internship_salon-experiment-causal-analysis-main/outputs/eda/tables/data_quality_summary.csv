@@ -1,0 +1,8 @@
+quality_check,count
+Missing cells across all cleaned datasets,691669
+Appointment records flagged for review,9613
+Records flagged for revenue validation,0
+Revenue records with negative total revenue,0
+Revenue records with missing total revenue,0
+Days outside the 1.5 IQR appointment-count fence,0
+Unexpected category values,0

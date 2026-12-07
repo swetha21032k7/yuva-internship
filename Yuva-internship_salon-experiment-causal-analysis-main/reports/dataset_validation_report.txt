@@ -1,0 +1,138 @@
+SYNTHETIC / SIMULATED DATASET VALIDATION
+This report concerns fictional generated data, not actual salon or customer records.
+
+DATASETS AND COUNTS
+Appointment records: 300,000 (expected 300,000)
+Customers: 40,000
+Outlets: 22 (expected 22)
+Stylists: 176
+Services: 18
+
+DIMENSION DATA TYPES
+- customers: customer_id=str, customer_age=float64, customer_gender=str, customer_city=str, customer_segment=str, customer_previous_visits=float64
+- outlets: outlet_id=str, outlet_name=str, outlet_location=str, experiment_group=str
+- stylists: stylist_id=str, outlet_id=str, stylist_experience_years=int64
+- services: service_id=str, service_name=str, service_category=str, service_duration_minutes=int64, service_price=int64
+
+APPOINTMENT COLUMNS AND CSV-INFERRED DATA TYPES
+- appointment_id: str
+- appointment_date: str
+- appointment_time: str
+- appointment_status: str
+- booking_channel: str
+- is_walkin: bool
+- cancellation_reason: str
+- customer_id: str
+- customer_age: float64
+- customer_gender: str
+- customer_city: str
+- customer_segment: str
+- customer_previous_visits: float64
+- service_id: str
+- service_name: str
+- service_category: str
+- service_duration_minutes: int64
+- service_price: float64
+- stylist_id: str
+- stylist_experience_years: float64
+- outlet_id: str
+- outlet_name: str
+- outlet_location: str
+- product_sold: str
+- product_revenue: float64
+- service_revenue: float64
+- total_revenue: float64
+- estimated_service_cost: float64
+- estimated_product_cost: float64
+- estimated_profit: float64
+- experiment_group: str
+- treatment_applied: bool
+- discount_percentage: float64
+- pre_experiment_revenue: float64
+- experiment_period: str
+
+MISSING VALUES IN APPOINTMENTS
+- appointment_id: 0
+- appointment_date: 0
+- appointment_time: 615
+- appointment_status: 0
+- booking_channel: 0
+- is_walkin: 0
+- cancellation_reason: 258,028
+- customer_id: 11,697
+- customer_age: 5,963
+- customer_gender: 3,304
+- customer_city: 4,493
+- customer_segment: 3,047
+- customer_previous_visits: 6,116
+- service_id: 0
+- service_name: 0
+- service_category: 0
+- service_duration_minutes: 0
+- service_price: 0
+- stylist_id: 0
+- stylist_experience_years: 1,519
+- outlet_id: 0
+- outlet_name: 0
+- outlet_location: 883
+- product_sold: 242,978
+- product_revenue: 0
+- service_revenue: 0
+- total_revenue: 0
+- estimated_service_cost: 0
+- estimated_product_cost: 0
+- estimated_profit: 0
+- experiment_group: 0
+- treatment_applied: 0
+- discount_percentage: 0
+- pre_experiment_revenue: 150,000
+- experiment_period: 0
+
+DUPLICATES
+Duplicate appointment IDs: 0
+Exact duplicate appointment rows (including appointment_id): 0
+
+APPOINTMENT STATUS DISTRIBUTION
+- cancelled: 29,649
+- completed: 258,028
+- no_show: 12,323
+Walk-in records with missing customer IDs: 11,697
+No-shows intentionally recorded as cancelled: 2,680
+Appointment service labels differing from canonical service labels: 22,682
+
+EXPERIMENT ASSIGNMENT AND PERIOD
+- outlet assignment: control: 11 outlets
+- outlet assignment: treatment: 11 outlets
+- appointment rows: experiment: 150,000
+- appointment rows: pre_experiment: 150,000
+Rows with treatment flag inconsistent with outlet assignment/period: 0
+Rows with experiment group inconsistent with outlet assignment: 0
+Rows where stylist does not belong to appointment outlet: 0
+Rows with outlet name inconsistent with outlet ID: 0
+Rows with invalid discount assignment: 0
+Rows with dates outside their assigned period: 0
+Pre-period rows with a nonmissing pre_experiment_revenue: 0
+Experiment rows missing pre_experiment_revenue: 0
+
+RELATIONSHIP CHECKS (unmatched nonmissing IDs)
+- customer_id: 0
+- outlet_id: 0
+- stylist_id: 0
+- service_id: 0
+
+NEGATIVE / NONNUMERIC PRICE, REVENUE, AND COST VALUES
+- service_price: negative=0; nonnumeric=0
+- product_revenue: negative=0; nonnumeric=0
+- service_revenue: negative=0; nonnumeric=0
+- total_revenue: negative=0; nonnumeric=0
+- estimated_service_cost: negative=0; nonnumeric=0
+- estimated_product_cost: negative=0; nonnumeric=0
+
+Outlet baseline values consistent with pre-period realized revenue: 22/22
+
+NOTES
+- Synthetic quality issues are intentional: alias service labels, misrecorded no-shows, unlinked walk-ins, and selected missing values.
+- No-show misclassification is flagged by cancellation_reason for traceability; it is not a hidden or inferred real-world label.
+- Revenue is simulated. The treatment applies discounts in assigned outlets during the experiment period; no demand response or revenue increase is guaranteed.
+
+VALIDATION RESULT: PASS

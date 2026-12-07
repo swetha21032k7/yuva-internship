@@ -1,0 +1,9 @@
+population,customer_count
+All unique customers with a nonmissing ID,39979
+Customers present in both periods,37852
+Customers present only in pre-period,1032
+Customers present only in experiment period,1095
+Customers visiting multiple outlets,39709
+Customers with treatment assignment inconsistent across visits,37832
+CUPED-eligible baseline customers with consistent assignment,1837
+Known customers excluded from customer-level CUPED,38142

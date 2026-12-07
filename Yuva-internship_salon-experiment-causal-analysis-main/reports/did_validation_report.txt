@@ -1,0 +1,23 @@
+DiD VALIDATION: PASS
+All analyzed data and findings are synthetic/simulated.
+Appointments inspected: 300,000
+Outlets included: 22
+Treatment outlets: 11
+Control outlets: 11
+Pre-period appointments: 150,000
+Post-period appointments: 150,000
+Outlet-period rows: 44
+Charts present: 6/6
+Tables present: 10/10
+Notebook code cells executed: 9/9
+CUPED performed: No
+Raw and cleaned source hashes unchanged: True
+
+CHECKS
+- PASS: Verified 150,000 pre-period and 150,000 post-period appointments across the specified dates.
+- PASS: Cancelled/no-show rows remain in the denominator with zero recorded revenue.
+- PASS: All 22 outlets are retained in both periods; counts and revenue reconcile.
+- PASS: DiD arithmetic reconciles; p-values, confidence intervals, and 22-cluster counts are valid.
+- PASS: Parallel-trends data contains only pre-period outlet-month observations.
+- PASS: Notebook executed without errors: 9 code cells.
+- PASS: Raw and cleaned CSV hashes are unchanged during validation.

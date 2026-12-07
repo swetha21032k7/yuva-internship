@@ -1,0 +1,3 @@
+outcome,treatment_pre_appointment_weighted_mean,treatment_post_appointment_weighted_mean,control_pre_appointment_weighted_mean,control_post_appointment_weighted_mean,treatment_change,control_change,appointment_weighted_did,weighting_note
+Average revenue per appointment,2685.8977050557005,2473.7542370654546,2671.7545975687435,2662.8285466800207,-212.14346799024588,-8.926050888722784,-203.2174171015231,Each appointment is equally weighted; outlet volume is not equalized.
+Estimated profit per appointment,1717.679724636278,1580.4004920264863,1708.117130332459,1702.3316312305208,-137.27923260979173,-5.785499101938285,-131.49373350785345,Each appointment is equally weighted; outlet volume is not equalized.

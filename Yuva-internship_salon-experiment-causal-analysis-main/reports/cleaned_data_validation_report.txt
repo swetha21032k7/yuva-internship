@@ -1,0 +1,88 @@
+CLEANED SYNTHETIC DATA VALIDATION
+All inputs and outputs are synthetic/simulated records.
+
+ROW COUNTS AND DIMENSION FILES
+- Appointments: 300,000 raw / 300,000 cleaned; reconciled: PASS
+- `salon_customers_cleaned.csv`: 40,000 raw / 40,000 cleaned rows; key preserved and unique: PASS
+- `salon_outlets_cleaned.csv`: 22 raw / 22 cleaned rows; key preserved and unique: PASS
+- `salon_stylists_cleaned.csv`: 176 raw / 176 cleaned rows; key preserved and unique: PASS
+- `salon_services_cleaned.csv`: 18 raw / 18 cleaned rows; key preserved and unique: PASS
+
+KEYS, MISSING CUSTOMER IDS, AND DEDUPLICATION
+- Distinct appointment IDs: raw=300,000; cleaned=300,000
+- Duplicate appointment IDs: raw=0; cleaned=0
+- Missing customer IDs: raw=11,697; cleaned=11,697
+- Walk-in rows retaining missing customer IDs: raw=11,697; cleaned=11,697
+- Outlet count in cleaned outlet dimension: 22 (expected 22)
+
+REQUIRED CAUSAL-ANALYSIS FIELDS
+- `outlet_id`: present
+- `total_revenue`: present
+- `experiment_group`: present
+- `treatment_applied`: present
+- `discount_percentage`: present
+- `pre_experiment_revenue`: present
+- `experiment_period`: present
+
+CLEANING AUDIT
+- Explicit marker-based status corrections: 2,680
+- Unexpected status-change chunks: 0
+- Appointment records flagged for review: 9,613
+- Financial anomaly rows: 0
+- Financial anomaly rows not flagged: 0
+- Financial values changed: 0
+- Invalid cleaned appointment dates: 0
+
+CLEANED APPOINTMENT MISSING VALUES
+- appointment_date: 0
+- appointment_id: 0
+- appointment_status: 0
+- appointment_status_corrected: 0
+- appointment_status_original: 0
+- appointment_status_review_flag: 0
+- appointment_time: 615
+- booking_channel: 0
+- cancellation_reason: 258,028
+- customer_age: 5,963
+- customer_city: 4,493
+- customer_gender: 3,304
+- customer_id: 11,697
+- customer_previous_visits: 6,116
+- customer_segment: 3,047
+- discount_percentage: 0
+- estimated_product_cost: 0
+- estimated_profit: 0
+- estimated_service_cost: 0
+- experiment_group: 0
+- experiment_period: 0
+- is_walkin: 0
+- outlet_id: 0
+- outlet_location: 883
+- outlet_name: 0
+- pre_experiment_revenue: 150,000
+- product_revenue: 0
+- product_sold: 242,978
+- record_review_flag: 0
+- record_review_reasons: 0
+- revenue_validation_flag: 0
+- service_category: 0
+- service_duration_minutes: 0
+- service_id: 0
+- service_name: 0
+- service_name_original: 0
+- service_price: 0
+- service_revenue: 0
+- stylist_experience_years: 1,519
+- stylist_id: 0
+- total_revenue: 0
+- treatment_applied: 0
+
+RELATIONSHIP MISMATCHES
+- customer_id: 0
+- outlet_experiment_group: 0
+- outlet_id: 0
+- service_id: 0
+- stylist_id: 0
+- stylist_outlet: 0
+
+RESULT: PASS

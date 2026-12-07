@@ -1,0 +1,6 @@
+field,q1,q3,lower_iqr_fence,upper_iqr_fence,outside_fence_count,note
+service_revenue,500.0,2200.0,-2050.0,4750.0,53936,Descriptive flag only; no rows removed or changed.
+product_revenue,0.0,0.0,0.0,0.0,57022,Descriptive flag only; no rows removed or changed.
+total_revenue,500.0,2750.0,-2875.0,6125.0,41662,Descriptive flag only; no rows removed or changed.
+estimated_profit,346.2508806817402,1650.1713632935362,-1609.6298432359538,3606.05208721123,43416,Descriptive flag only; no rows removed or changed.
+daily_appointment_count,736.0,971.0,383.5,1323.5,0,Descriptive flag only; no dates removed or changed.

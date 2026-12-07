@@ -1,0 +1,28 @@
+Final Documentation Validation
+Scope: documentation, referenced existing charts, and read-only CSV hash comparison.
+No analysis or dataset writes are performed by this validator.
+
+PASS - Required documentation and source reports exist: all expected files present
+PASS - Raw and cleaned CSV files exist for hash comparison: all ten CSVs present
+PASS - All 21 required report sections are present: all required headings present
+PASS - All existing phase reports are correctly referenced: all 13 source reports linked
+PASS - Verified headline figures appear in the final report: all required figures present
+PASS - Synthetic disclaimer and key limitations are documented: disclaimer and limitations present
+PASS - Embedded existing charts resolve to files: 9 embedded charts found
+PASS - README and execution guide identify synthetic data and safe run order: synthetic disclaimer and generator write warning are present
+PASS - Raw and cleaned CSV hashes unchanged during validation: all ten hashes match before and after checks
+
+Raw and cleaned CSV SHA-256 comparison:
+- data\processed\salon_appointments_cleaned.csv: before=9be36c6ad7896726180ca6ee007661ee27e1644b9f63bd07b5779383c6a2c648; after=9be36c6ad7896726180ca6ee007661ee27e1644b9f63bd07b5779383c6a2c648
+- data\processed\salon_customers_cleaned.csv: before=230f56804ae6c983050c979e78bd7363cb0564bd15a9abe5421a4f02620dbecd; after=230f56804ae6c983050c979e78bd7363cb0564bd15a9abe5421a4f02620dbecd
+- data\processed\salon_outlets_cleaned.csv: before=30e305d0ff08c21926db776315d791bd8d47e4331a4302ffa6b02ab217fdbc03; after=30e305d0ff08c21926db776315d791bd8d47e4331a4302ffa6b02ab217fdbc03
+- data\processed\salon_services_cleaned.csv: before=36506b7f1d0393df4ae8ff8c759dac75547072d2c67a230c4dad67dcdea94b26; after=36506b7f1d0393df4ae8ff8c759dac75547072d2c67a230c4dad67dcdea94b26
+- data\processed\salon_stylists_cleaned.csv: before=8bc32790301d158ac4da46e61733d6e3b56caaf1eebeb6c276b1773a9c6bb052; after=8bc32790301d158ac4da46e61733d6e3b56caaf1eebeb6c276b1773a9c6bb052
+- data\raw\salon_appointments_synthetic.csv: before=1c5262cad9e67a27350fa2a2417c22710a45d8089b07ccc5c2290edce8068727; after=1c5262cad9e67a27350fa2a2417c22710a45d8089b07ccc5c2290edce8068727
+- data\raw\salon_customers_synthetic.csv: before=7663d04b2e5ffe1cbb47b309c93d4737b3a6421ed0a194f98814adb612520afc; after=7663d04b2e5ffe1cbb47b309c93d4737b3a6421ed0a194f98814adb612520afc
+- data\raw\salon_outlets_synthetic.csv: before=30e305d0ff08c21926db776315d791bd8d47e4331a4302ffa6b02ab217fdbc03; after=30e305d0ff08c21926db776315d791bd8d47e4331a4302ffa6b02ab217fdbc03
+- data\raw\salon_services_synthetic.csv: before=36506b7f1d0393df4ae8ff8c759dac75547072d2c67a230c4dad67dcdea94b26; after=36506b7f1d0393df4ae8ff8c759dac75547072d2c67a230c4dad67dcdea94b26
+- data\raw\salon_stylists_synthetic.csv: before=8bc32790301d158ac4da46e61733d6e3b56caaf1eebeb6c276b1773a9c6bb052; after=8bc32790301d158ac4da46e61733d6e3b56caaf1eebeb6c276b1773a9c6bb052
+
+Overall result: PASS
+PDF export: not produced; no supported PDF renderer was detected in the existing environment.

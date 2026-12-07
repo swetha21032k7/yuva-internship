@@ -1,0 +1,7 @@
+outcome,experiment_group,pre_period_mean,post_period_mean,change_post_minus_pre
+Average revenue per appointment,control,2672.161648465378,2664.3937807795164,-7.767867685861802
+Average revenue per appointment,treatment,2686.281200531335,2474.118344055029,-212.16285647630593
+Estimated profit per appointment,control,1708.4458538629087,1703.3097934920029,-5.136060370905852
+Estimated profit per appointment,treatment,1718.0286733411392,1580.5404316959982,-137.488241645141
+Completed appointment rate,control,0.8607147266022707,0.8589232804806481,-0.0017914461216225197
+Completed appointment rate,treatment,0.8597427154170074,0.8608327477329808,0.0010900323159733771

@@ -1,0 +1,7 @@
+experiment_group,appointment_status,appointments,within_group_percent
+control,cancelled,13286,8.996783477230405
+control,completed,126990,85.99288979177247
+control,no_show,7399,5.0103267309971224
+treatment,cancelled,13683,8.982767109798129
+treatment,completed,131038,86.02527490562942
+treatment,no_show,7604,4.99195798457246

@@ -1,0 +1,4 @@
+metric,mean,variance,standard_deviation,pre_post_correlation
+Pre-experiment revenue per eligible customer,5859.635274904736,38316592.84075936,6190.039809303278,0.0048899821240876344
+Experiment-period revenue per eligible customer,4683.886771910724,34837113.32295674,5902.297291983583,
+CUPED-adjusted experiment revenue per eligible customer,4683.886771910724,34836280.30050968,5902.226723916126,

@@ -1,0 +1,24 @@
+A/B TESTING VALIDATION: PASS
+All analyzed data and results are synthetic/simulated.
+Appointment records inspected: 300,000
+Outlets included: 22
+Control outlets: 11
+Treatment outlets: 11
+Pre-period appointments: 150,000
+Experiment-period appointments: 150,000
+Charts present: 6/6
+Tables present: 9/9
+Notebook code cells: 13; all executed: True
+Difference-in-Differences performed: No
+CUPED performed: No
+Source hashes unchanged: True
+
+CHECKS
+- PASS: Outlet allocation is 11 treatment / 11 control.
+- PASS: Dates verified: pre-period 2025-01-01 to 2025-06-30; experiment 2025-07-01 to 2025-12-31.
+- PASS: Treatment flags and discount values are consistent with assignment.
+- PASS: Cancelled and no-show rows retain zero revenue and remain in the denominator.
+- PASS: Experiment-period counts reconcile: 76,114 treatment, 73,886 control.
+- PASS: P-values are in [0, 1]; Welch confidence intervals are ordered and contain their estimates.
+- PASS: Notebook executed successfully: 13 code cells.
+- PASS: Raw and cleaned source-file hashes are unchanged during validation.

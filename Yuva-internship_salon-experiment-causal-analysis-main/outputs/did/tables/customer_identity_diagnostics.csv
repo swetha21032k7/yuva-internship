@@ -1,0 +1,5 @@
+experiment_group,period,appointment_count,missing_customer_id_appointments,identified_customer_appointments,identified_customer_ids,missing_customer_id_share,identified_ids_appearing_at_multiple_outlets_all_periods,identity_limit
+control,post,73886,2940,70946,33264,0.03979102942370679,39709,"Only nonmissing IDs are counted; cross-outlet IDs indicate possible movement, not proven spillover."
+control,pre,73789,2870,70919,33142,0.03889468619984009,39709,"Only nonmissing IDs are counted; cross-outlet IDs indicate possible movement, not proven spillover."
+treatment,post,76114,2930,73184,33638,0.038494889245079746,39709,"Only nonmissing IDs are counted; cross-outlet IDs indicate possible movement, not proven spillover."
+treatment,pre,76211,2957,73254,33618,0.03880017320334335,39709,"Only nonmissing IDs are counted; cross-outlet IDs indicate possible movement, not proven spillover."

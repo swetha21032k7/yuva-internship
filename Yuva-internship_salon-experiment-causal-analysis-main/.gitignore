@@ -1,0 +1,26 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Environment secrets
+.env
+.env.*
+
+# Generated datasets (keep large CSVs out of Git)
+data/raw/*.csv
+data/processed/*.csv

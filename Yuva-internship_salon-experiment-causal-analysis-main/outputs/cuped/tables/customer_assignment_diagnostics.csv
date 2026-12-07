@@ -1,0 +1,6 @@
+diagnostic,count,interpretation
+Unique nonmissing customer IDs,39979,Identified synthetic customer records only.
+Customers visiting multiple outlets,39709,Includes multiple outlets within the same assigned group.
+Customers whose treatment assignment changes across visits,37832,Mixed treatment/control outlet assignments; not forced into one group.
+Baseline customers excluded for inconsistent assignment,37047,Excluded from customer-level treatment/control CUPED comparison.
+Experiment-only customers excluded from baseline CUPED cohort,1095,No pre-period covariate; included in population counts but not CUPED fitting.
